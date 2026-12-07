@@ -20,5 +20,6 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1523-count-odd-numbers-in-an-interval-range](https://github.com/manasa182/LeetCode-Solutions/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [2469-convert-the-temperature](https://github.com/manasa182/LeetCode-Solutions/tree/main/2469-convert-the-temperature/) | Easy |
 <!---LeetCode Topics End-->
