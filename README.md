@@ -20,6 +20,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0007-reverse-integer](https://github.com/manasa182/LeetCode-Solutions/tree/main/0007-reverse-integer/) | Medium |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/manasa182/LeetCode-Solutions/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [2235-add-two-integers](https://github.com/manasa182/LeetCode-Solutions/tree/main/2235-add-two-integers/) | Easy |
 | [2469-convert-the-temperature](https://github.com/manasa182/LeetCode-Solutions/tree/main/2469-convert-the-temperature/) | Easy |
